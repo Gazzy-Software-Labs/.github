@@ -1,12 +1,12 @@
 <div align="center">
 
-# Gazzy Software Labs
+<img src="https://raw.githubusercontent.com/Gazzy-Software-Labs/.github/main/assets/hero.svg" alt="Gazzy Software Labs: useful software, built with care. Web apps, bots and AI automation, monitoring, DevOps." width="100%">
 
 ### Production software for real-world problems: bots, dashboards, realtime platforms and the infrastructure underneath.
 
 **Full-stack engineering · Telegram & AI automation · Monitoring & DevOps** · New Delhi, India · Remote worldwide
 
-[**Selected work**](#-selected-work) · [**Services**](#-what-i-build-for-clients) · [**How I work**](#-how-i-work) · [**Tech stack**](#-tech-stack) · [**Start a project**](#-start-a-project)
+[**Selected work**](#-selected-work) · [**Services**](#-what-i-build-for-clients) · [**Under the hood**](#-under-the-hood) · [**How I work**](#-how-i-work) · [**Tech stack**](#-tech-stack) · [**Start a project**](#-start-a-project)
 
 </div>
 
@@ -110,6 +110,63 @@ An interactive app that teaches system design from production systems: request w
 | **Monitoring, IoT & network tooling** | Collectors, uptime and incident systems, alerting that avoids alert storms | NetDash |
 | **DevOps, deployment & hardening** | CI/CD on GitHub Actions, Docker, Linux and systemd, VPS setup, Netlify, Render, Supabase and Neon, backups, security reviews | All projects |
 | **Rescue & maintenance** | Stabilising, testing and documenting an existing codebase, then keeping it healthy | Same test, CI and docs standards as every project above |
+
+## 🔩 Under the hood
+
+Most projects share the same backbone, scaled up or down to fit the budget:
+
+```mermaid
+flowchart LR
+    U["👤 Users"] --> W["Web app / PWA<br/>React · TypeScript"]
+    U --> B["Telegram bot<br/>aiogram · python-telegram-bot"]
+    W --> A["API<br/>Node.js · Fastify · FastAPI · serverless functions"]
+    B --> A
+    A <--> D[("PostgreSQL / SQLite")]
+    A --> Q["Queues & workers<br/>bounded concurrency"]
+    Q --> X["External services<br/>AI models · payments · media tools"]
+    A -. realtime .-> W
+    CI["GitHub Actions<br/>tests · build · deploy"] --> H["Hosting<br/>VPS · Docker · Netlify · Render"]
+    H -. health checks .-> M["Monitoring & alerts<br/>uptime · incidents · Telegram"]
+```
+
+<details>
+<summary><b>Example: the request path through All-Media Downloader</b></summary>
+
+<br>
+
+A production bot on a VM with under 1 GB of RAM. Every stage exists to keep memory, disk and bandwidth inside hard limits:
+
+```mermaid
+flowchart LR
+    A["Telegram request"] --> B["Validate &<br/>rate-limit"]
+    B --> C["Metadata cache<br/>single-flight"]
+    C --> D["Fair download queue<br/>per-user limits"]
+    D --> E["Download workers<br/>yt-dlp · FFmpeg"]
+    E --> F["Upload gate<br/>in-flight byte budget"]
+    F --> G["Stream from disk<br/>to chat"]
+    G --> H["Cleanup &<br/>SQLite history"]
+```
+
+[Architecture walkthrough →](https://github.com/gazzylabs/all-media-downloader/blob/main/docs/ARCHITECTURE.md) · [Design decisions →](https://github.com/gazzylabs/all-media-downloader/blob/main/docs/DECISIONS.md)
+
+</details>
+
+<details>
+<summary><b>What I pay attention to when building</b></summary>
+
+<br>
+
+| Principle | In practice |
+|---|---|
+| **Resource limits shape the design** | Concurrency, memory and bandwidth limits are made explicit with queues, admission control and budgets, not discovered in production. |
+| **Failure behaviour is a feature** | Offline buffering and replay, idempotent writes, honest "can't load" states, and alerts that say what happened and what to do. |
+| **Privacy by construction** | Separate redacted views for visitors, no message content in logs, least-privilege database access. |
+| **Measured, not claimed** | Benchmarks and test results are kept in the repo and labelled as measured, derived from code or illustrative. |
+| **Maintainability** | Architecture notes, decision records and CI checks, so the next change is easy, whoever makes it. |
+
+[Explore the engineering lessons behind these projects →](https://project-learnings.netlify.app)
+
+</details>
 
 ## 🧭 How I work
 
