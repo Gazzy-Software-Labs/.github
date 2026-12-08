@@ -109,7 +109,7 @@ An interactive app that teaches system design from production systems: request w
 | **Realtime backends & APIs** | TypeScript and Node.js or Python services, PostgreSQL, WebSockets, payment gateways (Razorpay, Telegram Stars), ticketing | KPL · NetDash |
 | **Monitoring, IoT & network tooling** | Collectors, uptime and incident systems, alerting that avoids alert storms | NetDash |
 | **DevOps, deployment & hardening** | CI/CD on GitHub Actions, Docker, Linux and systemd, VPS setup, Netlify, Render, Supabase and Neon, backups, security reviews | All projects |
-| **Rescue & maintenance** | Stabilising, testing and documenting an existing codebase, then keeping it healthy | — |
+| **Rescue & maintenance** | Stabilising, testing and documenting an existing codebase, then keeping it healthy | Same test, CI and docs standards as every project above |
 
 ## 🧭 How I work
 
@@ -128,24 +128,32 @@ An interactive app that teaches system design from production systems: request w
 
 ## 🛠 Tech stack
 
-**Languages:** TypeScript · JavaScript · Python · SQL · Bash
-**Frontend:** React 18/19 · Vite · Tailwind CSS · PWA and service workers · Playwright
-**Backend:** Node.js · Fastify · Netlify Functions · asyncio · aiogram · python-telegram-bot · Socket.IO
-**Data:** PostgreSQL · Supabase (RLS, Realtime, Storage) · Neon · Drizzle ORM · SQLite (WAL)
-**AI & media:** Google Gemini · DeepL · OCR (ONNX) · FFmpeg · yt-dlp
-**Payments:** Razorpay · Telegram Stars
-**Infra & ops:** Linux · systemd · Docker · Nginx · GitHub Actions · Netlify · Render · Cloudflare Pages · VPS
-**Quality:** pytest · Playwright · mypy `--strict` · ruff · bandit · pip-audit · Lighthouse
+| Area | Technologies |
+|---|---|
+| **Languages** | TypeScript · JavaScript · Python · SQL · Bash |
+| **Frontend** | React 18/19 · Vite · Tailwind CSS · PWA & service workers |
+| **Backend** | Node.js · Fastify · Netlify Functions · Python asyncio · aiogram · python-telegram-bot · Socket.IO |
+| **Data** | PostgreSQL · Supabase (RLS, Realtime, Storage) · Neon · Drizzle ORM · SQLite (WAL) |
+| **AI & media** | Google Gemini · DeepL · OCR (ONNX) · FFmpeg · yt-dlp |
+| **Payments** | Razorpay · Telegram Stars |
+| **Infra & ops** | Linux · systemd · Docker · Nginx · GitHub Actions · Netlify · Render · Cloudflare Pages · VPS |
+| **Quality** | pytest · Playwright · mypy `--strict` · ruff · bandit · pip-audit · Lighthouse |
+
+---
 
 ## 📬 Start a project
 
-Tell me what you're building, who it's for and where you need help. A few sentences is enough to start.
-
-- 📧 **Email:** [gazzylabs@gmail.com](mailto:gazzylabs@gmail.com)
-<!-- TODO: add Upwork profile link -->
-- 💬 **Open an enquiry:** [new project enquiry](https://github.com/Gazzy-Software-Labs/.github/issues/new?title=Project%20enquiry) <sub>(creates a public GitHub issue, so keep it non-confidential)</sub>
-- 🧑‍💻 **Engineer profile:** [@gazzylabs](https://github.com/gazzylabs)
+Have a product idea, a workflow to automate, or a system that needs fixing? Send a short note covering **what you're building**, **who it's for** and **your timeline**. You'll get a reply within 24 hours with next steps or a few clarifying questions.
 
 <div align="center">
-<sub>Gazzy Software Labs · Full-stack engineering, DevOps and cloud automation · Built and documented with care.</sub>
+
+[![Email gazzylabs@gmail.com](https://img.shields.io/badge/Email-gazzylabs%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gazzylabs@gmail.com)
+<!-- TODO: add Upwork profile badge here -->
+
+<sub>Prefer GitHub? <a href="https://github.com/Gazzy-Software-Labs/.github/issues/new?title=Project%20enquiry">Open a project enquiry</a>. It's public, so keep it non-confidential.</sub>
+
+<br><br>
+
+<sub><b>Gazzy Software Labs</b> · Full-stack engineering, automation and DevOps · New Delhi, India · Working with clients worldwide</sub>
+
 </div>
