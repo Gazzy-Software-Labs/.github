@@ -27,14 +27,14 @@ I take on the whole product: the interface people use, the API and database behi
 
 A monitoring system for homes, schools and offices. It tells you **what** failed, **where** it failed (your own network or your ISP) and **what to do next**. It combines a local Python collector with a cloud "sentinel" on a VPS, so it can tell a real ISP outage apart from a laptop that simply went to sleep.
 
-<img src="https://raw.githubusercontent.com/gazzylabs/netdash-showcase/main/docs/screenshots/overview.png" alt="NetDash dashboard showing status, uptime, latency and per-access-point heartbeat bars" width="100%">
+<img src="https://raw.githubusercontent.com/Gazzy-Software-Labs/project-showcases/main/netdash/docs/screenshots/overview.png" alt="NetDash dashboard showing status, uptime, latency and per-access-point heartbeat bars" width="100%">
 
 - **Diagnosis, not just alerts.** It covers 15+ failure classes, and each verdict comes with its evidence, a confidence level and a recommended action.
 - **Privacy by construction.** Visitors get their own API that redacts IPs, MACs, SSIDs and firmware. Postgres row-level security blocks all anonymous access.
 - **Resilient.** It buffers telemetry on disk while offline and replays it in order. Writes are idempotent, and the dashboard never shows a stale "all clear".
 - **Tested across Linux, macOS and Windows.** CI runs Python and JS suites plus database access-rule tests. Headless-browser checks cover privacy, accessibility contrast and layout shift.
 
-[**Showcase & screenshots →**](https://github.com/gazzylabs/netdash-showcase) · [**Code highlights →**](https://github.com/gazzylabs/netdash-showcase/blob/main/docs/HIGHLIGHTS.md) <sub>Full source and a live walkthrough are available to prospective clients on request.</sub>
+[**Showcase & screenshots →**](https://github.com/Gazzy-Software-Labs/project-showcases/tree/main/netdash) · [**Code highlights →**](https://github.com/Gazzy-Software-Labs/project-showcases/blob/main/netdash/docs/HIGHLIGHTS.md) <sub>Full source and a live walkthrough are available to prospective clients on request.</sub>
 
 ---
 
@@ -72,6 +72,24 @@ A complete platform built for a community cricket league. It provides ball-by-ba
 
 ---
 
+### 🌍 GeoCheck: see how a website responds from other countries
+**FastAPI · SQLite · Docker · Railway · Webshare proxies**
+
+One click tests a page from every proxy location plus the server itself, and reports reachability, timings, redirects, CDN edge, SSL expiry and bot-protection blocks. It has a public tester, an admin dashboard, SSRF protection, encrypted credentials and a bandwidth guard that stops before the proxy plan's allowance is at risk. 89 automated tests.
+
+[**Showcase & screenshots →**](https://github.com/Gazzy-Software-Labs/project-showcases/tree/main/geocheck)
+
+---
+
+### 🎞️ ClearFrame Studio: video restoration that measures itself
+**Python · ffmpeg · OpenCV · FastAPI · Hugging Face Spaces · Netlify**
+
+Analyses a short clip frame by frame, picks a restoration profile from what it measures, checks its own result and steps down when a profile does more harm than good. AI-origin disclosure labels are preserved pixel for pixel, and every job gets a provenance report. The full backend suite passes 186/186.
+
+[**Showcase & screenshot →**](https://github.com/Gazzy-Software-Labs/project-showcases/tree/main/clearframe-studio)
+
+---
+
 ### ⚙️ All-Media Downloader: a self-hosted media bot
 **Tagged v1.0.0 · Python · asyncio · yt-dlp · FFmpeg · SQLite WAL · systemd**
 
@@ -97,6 +115,8 @@ An interactive app that teaches system design from production systems: request w
 
 [**Try it live →**](https://project-learnings.netlify.app) · [**Source →**](https://github.com/gazzylabs/project-learnings)
 
+> 📂 **More case studies, with screenshots:** [project-showcases →](https://github.com/Gazzy-Software-Labs/project-showcases) · 🧠 **Technical deep dives:** [Project Learnings →](https://project-learnings.netlify.app)
+
 ---
 
 ## 💼 What I build for clients
@@ -107,7 +127,8 @@ An interactive app that teaches system design from production systems: request w
 | **AI-powered features** | LLM pipelines with cost routing, fallbacks, output validation, evaluation benchmarks and prompt-injection defences | Translator · Beyond Known |
 | **Web apps, dashboards & PWAs** | Fast, installable, accessible React frontends with live data | NetDash · KPL · Project Learnings |
 | **Realtime backends & APIs** | TypeScript and Node.js or Python services, PostgreSQL, WebSockets, payment gateways (Razorpay, Telegram Stars), ticketing | KPL · NetDash |
-| **Monitoring, IoT & network tooling** | Collectors, uptime and incident systems, alerting that avoids alert storms | NetDash |
+| **Monitoring, IoT & network tooling** | Collectors, uptime and incident systems, geo-reachability checks, alerting that avoids alert storms | NetDash · GeoCheck |
+| **Video & media processing** | ffmpeg and OpenCV pipelines, measured quality checks, job queues with quotas and refunds | ClearFrame · Media Downloader |
 | **DevOps, deployment & hardening** | CI/CD on GitHub Actions, Docker, Linux and systemd, VPS setup, Netlify, Render, Supabase and Neon, backups, security reviews | All projects |
 | **Rescue & maintenance** | Stabilising, testing and documenting an existing codebase, then keeping it healthy | Same test, CI and docs standards as every project above |
 
