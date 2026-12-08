@@ -108,14 +108,7 @@ A serverless pipeline that turns fresh sources into an original Instagram carous
 
 ---
 
-### 🧩 Project Learnings: an interactive engineering knowledge base
-**TypeScript · React · local-first**
-
-An interactive app that teaches system design from production systems: request walkthroughs, simulations of queues and capacity, flashcards and mock interviews. It labels every statement as measured, derived from code or illustrative. That is the same standard I apply to client reporting.
-
-[**Try it live →**](https://project-learnings.netlify.app)
-
-> 📂 **More case studies, with screenshots:** [project-showcases →](https://github.com/Gazzy-Software-Labs/project-showcases) · 🧠 **Technical deep dives:** [Project Learnings →](https://project-learnings.netlify.app)
+> 📂 **More case studies, with screenshots and demos:** [project-showcases →](https://github.com/Gazzy-Software-Labs/project-showcases)
 
 ---
 
@@ -125,7 +118,7 @@ An interactive app that teaches system design from production systems: request w
 |---|---|---|
 | **Telegram bots & chat automation** | Bots with payments, inline mode, role-based commands, media processing and admin panels | Translator · Media Downloader · NetDash alerts |
 | **AI-powered features** | LLM pipelines with cost routing, fallbacks, output validation, evaluation benchmarks and prompt-injection defences | Translator · Beyond Known |
-| **Web apps, dashboards & PWAs** | Fast, installable, accessible React frontends with live data | NetDash · KPL · Project Learnings |
+| **Web apps, dashboards & PWAs** | Fast, installable, accessible React frontends with live data | NetDash · KPL · GeoCheck |
 | **Realtime backends & APIs** | TypeScript and Node.js or Python services, PostgreSQL, WebSockets, payment gateways (Razorpay, Telegram Stars), ticketing | KPL · NetDash |
 | **Monitoring, IoT & network tooling** | Collectors, uptime and incident systems, geo-reachability checks, alerting that avoids alert storms | NetDash · GeoCheck |
 | **Video & media processing** | ffmpeg and OpenCV pipelines, measured quality checks, job queues with quotas and refunds | ClearFrame · Media Downloader |
@@ -184,8 +177,6 @@ flowchart LR
 | **Privacy by construction** | Separate redacted views for visitors, no message content in logs, least-privilege database access. |
 | **Measured, not claimed** | Benchmarks and test results are kept in the repo and labelled as measured, derived from code or illustrative. |
 | **Maintainability** | Architecture notes, decision records and CI checks, so the next change is easy, whoever makes it. |
-
-[Explore the engineering lessons behind these projects →](https://project-learnings.netlify.app)
 
 </details>
 
