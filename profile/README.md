@@ -143,7 +143,7 @@ An interactive app that teaches system design from production systems: request w
 
 ## 📬 Start a project
 
-Have a product idea, a workflow to automate, or a system that needs fixing? Send a short note covering **what you're building**, **who it's for** and **your timeline**. You'll get a reply within 24 hours with next steps or a few clarifying questions.
+Have a product idea, a workflow to automate, or a system that needs fixing? Send a short note covering **what you're building**, **who it's for** and **your timeline**. I'll reply with next steps or a few clarifying questions.
 
 <div align="center">
 
