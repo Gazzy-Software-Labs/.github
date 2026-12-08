@@ -113,7 +113,7 @@ A serverless pipeline that turns fresh sources into an original Instagram carous
 
 An interactive app that teaches system design from production systems: request walkthroughs, simulations of queues and capacity, flashcards and mock interviews. It labels every statement as measured, derived from code or illustrative. That is the same standard I apply to client reporting.
 
-[**Try it live →**](https://project-learnings.netlify.app) · [**Source →**](https://github.com/gazzylabs/project-learnings)
+[**Try it live →**](https://project-learnings.netlify.app)
 
 > 📂 **More case studies, with screenshots:** [project-showcases →](https://github.com/Gazzy-Software-Labs/project-showcases) · 🧠 **Technical deep dives:** [Project Learnings →](https://project-learnings.netlify.app)
 
